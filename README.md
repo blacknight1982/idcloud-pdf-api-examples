@@ -10,6 +10,8 @@ Try [IDCloud PDF to Structured Data on RapidAPI](https://rapidapi.com/blacknight
 
 **[Python tutorial — How invoice OCR turned a $147.50 total into a phantom subtotal](invoice-ocr-python.md)** · [Run the offline check](check_invoice.py) to catch misclassified amounts and distinguish missing tax from zero before importing into an ERP.
 
+**[Python tutorial — PDF to Markdown for RAG — Does oak trim cost $8 or $24?](pdf-to-markdown-rag-python.md)** · [Retrieve a table row](retrieve_quote.py) with column labels, currency and a page citation using only Python.
+
 ## Pick a sample
 
 | Goal | Input PDF | Recorded output | Python |
