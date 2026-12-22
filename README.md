@@ -6,6 +6,8 @@ Try [IDCloud PDF to Structured Data on RapidAPI](https://rapidapi.com/blacknight
 
 > **Privacy** — Use only synthetic, public or fully redacted PDFs you have permission to share. RapidAPI logs may include filenames, PDF content and extracted results. API providers can view those logs. Keep your key, uploads and live responses out of Git.
 
+**[Python tutorial — Extract PDF tables to CSV and catch errors that still add up to $94](pdf-table-extraction-python.md)** · Run a local extraction with pdfplumber, check the line items and compare the result with the API.
+
 ## Pick a sample
 
 | Goal | Input PDF | Recorded output | Python |
