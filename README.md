@@ -8,6 +8,8 @@ Try [IDCloud PDF to Structured Data on RapidAPI](https://rapidapi.com/blacknight
 
 **[Python tutorial — Extract PDF tables to CSV and catch errors that still add up to $94](pdf-table-extraction-python.md)** · Run a local extraction with pdfplumber, check the line items and compare the result with the API.
 
+**[Python tutorial — How invoice OCR turned a $147.50 total into a phantom subtotal](invoice-ocr-python.md)** · [Run the offline check](check_invoice.py) to catch misclassified amounts and distinguish missing tax from zero before importing into an ERP.
+
 ## Pick a sample
 
 | Goal | Input PDF | Recorded output | Python |
